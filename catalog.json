@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "استايل كلاسيكي",
+    "mainImage": "https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "تصميم كلاسيكي أنيق يناسب الديكورات التقليدية.",
+    "category": "كلاسيك"
+  },
+  {
+    "id": 2,
+    "name": "استايل مودرن",
+    "mainImage": "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "تصميم حديث وبسيط للمنازل العصرية.",
+    "category": "مودرن"
+  },
+  {
+    "id": 3,
+    "name": "استايل رول",
+    "mainImage": "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "استايل رول عملي وسهل الاستخدام.",
+    "category": "رول"
+  },
+  {
+    "id": 4,
+    "name": "استايل بلاك أوت",
+    "mainImage": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "استايل بلاك أوت للحماية من الضوء.",
+    "category": "بلاك أوت"
+  }
+]

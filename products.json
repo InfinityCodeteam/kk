@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "خطاف ستائر ذهبي",
+    "mainImage": "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    ],
+    "price": 50,
+    "description": "خطاف عالي الجودة مصنوع من المعدن الذهبي، يناسب جميع أنواع الستائر.",
+    "colors": ["ذهبي", "برونزي", "فضي"],
+    "category": "خطافات"
+  },
+  {
+    "id": 2,
+    "name": "عصا ستائر معدنية",
+    "mainImage": "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    ],
+    "price": 150,
+    "description": "عصا قوية وأنيقة لتعليق الستائر، متوفرة بأطوال مختلفة.",
+    "colors": ["أسود", "أبيض", "ذهبي"],
+    "category": "عصي"
+  },
+  {
+    "id": 3,
+    "name": "حلقة ستائر بلاستيكية",
+    "mainImage": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1604709177225-055f9946983a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    ],
+    "price": 20,
+    "description": "حلقات سهلة التركيب، مقاومة للصدأ.",
+    "colors": ["أبيض", "برونزي"],
+    "category": "حلقات"
+  },
+  {
+    "id": 4,
+    "name": "إكسسوار تزييني",
+    "mainImage": "https://images.unsplash.com/photo-1600585152220-90363fe7e115?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1600585152220-90363fe7e115?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1559056199-641a0ac21ff4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    ],
+    "price": 80,
+    "description": "إكسسوار فاخر لإضافة لمسة جمالية للستائر.",
+    "colors": ["ذهبي", "أسود"],
+    "category": "إكسسوارات أخرى"
+  }
+]
